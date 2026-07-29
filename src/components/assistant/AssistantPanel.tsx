@@ -244,7 +244,7 @@ export default function AssistantPanel() {
                 submit(input);
               }
             }}
-            placeholder="Message the assistant…  (Shift + Enter for a new line)"
+            placeholder="Message the assistant…"
             className="max-h-32 min-h-9 flex-1 resize-none bg-transparent py-1.5 text-sm outline-none placeholder:text-muted-foreground"
           />
           <Button
